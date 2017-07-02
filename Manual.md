@@ -1,1 +1,1 @@
-You find the manual (in Greek) of this application [here](/files/pde-greek-manual.pdf "Parser Development Environment Greek Manual")
+You find the manual (in Greek) of this application [here](files/pde-greek-manual.pdf "Parser Development Environment Greek Manual")
