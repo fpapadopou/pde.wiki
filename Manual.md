@@ -1,0 +1,1 @@
+You find the manual (in Greek) of this application [here](files/Parser\ Development\ Environment\ Manual.pdf "Parser Development Environment Greek Manual")
